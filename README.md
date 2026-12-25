@@ -3,7 +3,7 @@
 🚀 **Full Stack App Developer | Mobile Tech Enthusiast**  
 I’ve been developing mobile apps since **2014**, specializing in **Swift** for iOS and **Kotlin** for Android. I enjoy building high-performance apps, architecting scalable solutions, and leading mobile teams.  
 
-📱 Check out my **[portfolio](https://ofthewolf.github.io/)** for my latest work.  
+📱 Check out my **[portfolio](https://morfozz.web.app)** for my latest work.  
 
 <a href="https://www.toptal.com/developers/resume/ugur-bozkurt#NV4OPD">Hire me on Toptal</a>
 

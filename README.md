@@ -5,6 +5,8 @@ I’ve been developing mobile apps since **2014**, specializing in **Swift** for
 
 📱 Check out my **[portfolio](https://ofthewolf.github.io/)** for my latest work.  
 
+<a href="https://www.toptal.com/developers/resume/ugur-bozkurt#NV4OPD">Hire me on Toptal</a>
+
 ---
 
 ### 🔧 Tech Stack  
